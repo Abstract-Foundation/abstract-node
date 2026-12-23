@@ -79,8 +79,8 @@ image:
   registry: docker.io
   repository: matterlabs/external-node
   pullPolicy: IfNotPresent
-  tag: "v34.0.1"
-  digest: "sha256:ba3d1030097478a2d218b81d33aa2791507bac887cd43b98dd52492c52e695b8"
+  tag: "v34.4.0"
+  digest: "sha256:842d92e203d8cc079f63bab316b3a0866649c1669d872a0bb32807ce7f0f4b08"
 
 shutdownWrapper:
   enabled: false

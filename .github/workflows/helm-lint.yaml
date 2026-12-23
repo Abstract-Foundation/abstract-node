@@ -24,11 +24,6 @@ jobs:
         with:
           version: 'latest'
 
-      - name: Add Helm repositories
-        run: |
-          helm repo add stakewise https://charts.stakewise.io
-          helm repo update
-
       - name: Install Helm dependencies
         run: |
           for chart in charts/*/; do
