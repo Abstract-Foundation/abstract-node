@@ -12,8 +12,3 @@ home: https://abs.xyz
 sources:
   - https://github.com/matter-labs/zksync-era
 appVersion: "v34.4.0"
-
-dependencies:
-  - name: common
-    version: 1.x.x
-    repository: https://charts.stakewise.io/
